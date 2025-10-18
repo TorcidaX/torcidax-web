@@ -1,0 +1,107 @@
+---
+import { ui, languages } from '../i18n/ui';
+
+function getLangFromUrl(url: URL) {
+  const [, lang] = url.pathname.split('/');
+  if (lang in ui) return lang as keyof typeof ui;
+  return 'pt';
+}
+
+const lang = getLangFromUrl(Astro.url);
+const t = ui[lang];
+
+// Obtenemos la ruta de la página actual sin el idioma
+const currentPathWithoutLang = Astro.url.pathname.split('/').slice(2).join('/');
+---
+
+<header class="bg-gray-900/80 backdrop-blur-sm sticky top-0 z-50 w-full border-b border-gray-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+            <div class="flex-shrink-0">
+                <a href={`/${lang}/`} class="text-2xl font-black text-white">Torcida<span class="text-neon-green">X</span></a>
+            </div>
+
+            <nav class="hidden md:flex md:items-center md:space-x-6 lg:space-x-8">
+                <a href={`/${lang}/`} class="text-gray-300 hover:text-white transition-colors text-sm">{t['nav.fans']}</a>
+                <a href={`/${lang}/shop`} class="text-gray-300 hover:text-white transition-colors text-sm">{t['nav.shop']}</a>
+                <a href={`/${lang}/brands`} class="text-gray-300 hover:text-white transition-colors text-sm">{t['nav.brands']}</a>
+                <a href={`/${lang}/clubs`} class="text-gray-300 hover:text-white transition-colors text-sm">{t['nav.clubs']}</a>
+                <a href={`/${lang}/vision`} class="font-bold text-vision-blue hover:opacity-80 transition-opacity text-sm">{t['nav.vision']}</a>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <div class="relative hidden md:block" id="lang-switcher">
+                    <button id="lang-button" class="flex items-center text-sm font-medium text-gray-300 hover:text-white transition-colors">
+                        <span>{languages[lang]}</span>
+                        <svg class="ml-1 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                    </button>
+                    <div id="lang-menu" class="hidden absolute right-0 mt-2 w-28 bg-brand-dark-blue border border-gray-700 rounded-md shadow-lg">
+                        {Object.entries(languages).map(([code, name]) => (
+                            <a href={`/${code}/${currentPathWithoutLang}`} class:list={["block px-4 py-2 text-sm text-gray-300 hover:bg-gray-700", { "bg-gray-700": code === lang }]}>
+                                {name}
+                            </a>
+                        ))}
+                    </div>
+                </div>
+
+                <div class="hidden md:block">
+                    <a href="#" class="inline-block bg-neon-green text-gray-900 font-bold px-4 py-2 rounded-lg text-sm shadow-neon-green/50 hover:scale-105 transition-transform">
+                        {t['nav.cta']}
+                    </a>
+                </div>
+
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-300 hover:text-white focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" /></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="mobile-menu" class="md:hidden hidden">
+        <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 border-t border-gray-800">
+            <a href={`/${lang}/`} class="text-gray-300 hover:bg-gray-700 hover:text-white block px-3 py-2 rounded-md text-base font-medium">{t['nav.fans']}</a>
+            <a href={`/${lang}/shop`} class="text-gray-300 hover:bg-gray-700 hover:text-white block px-3 py-2 rounded-md text-base font-medium">{t['nav.shop']}</a>
+            <a href={`/${lang}/brands`} class="text-gray-300 hover:bg-gray-700 hover:text-white block px-3 py-2 rounded-md text-base font-medium">{t['nav.brands']}</a>
+            <a href={`/${lang}/clubs`} class="text-gray-300 hover:bg-gray-700 hover:text-white block px-3 py-2 rounded-md text-base font-medium">{t['nav.clubs']}</a>
+            <a href={`/${lang}/vision`} class="text-vision-blue hover:bg-gray-700 block px-3 py-2 rounded-md text-base font-bold">{t['nav.vision']}</a>
+        </div>
+    </div>
+</header>
+
+<script>
+    // --- Lógica del Menú Móvil (sin cambios) ---
+    const mobileMenuButton = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (mobileMenuButton && mobileMenu) {
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    }
+
+    // --- Lógica del Selector de Idiomas (CORREGIDA Y MEJORADA) ---
+    const langButton = document.getElementById('lang-button');
+    const langMenu = document.getElementById('lang-menu');
+
+    if (langButton && langMenu) {
+        // 1. Cuando se hace clic en el botón, se muestra/oculta el menú.
+        // Detenemos la propagación para que el clic no llegue al 'document'.
+        langButton.addEventListener('click', (event) => {
+            event.stopPropagation(); // Clave para evitar que se cierre inmediatamente
+            langMenu.classList.toggle('hidden');
+        });
+
+        // 2. Si se hace clic en cualquier lugar DENTRO del menú, no hacemos nada.
+        langMenu.addEventListener('click', (event) => {
+            event.stopPropagation();
+        });
+
+        // 3. Si se hace clic en cualquier otro lugar de la página, se cierra el menú.
+        document.addEventListener('click', () => {
+            if (!langMenu.classList.contains('hidden')) {
+                langMenu.classList.add('hidden');
+            }
+        });
+    }
+</script>

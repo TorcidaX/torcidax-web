@@ -1,0 +1,143 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+<Layout title="TorcidaX | Potencia tu Avatar">
+  <main class="w-full px-4">
+
+    <!-- ======================================= -->
+    <!-- SECCIÓN 1: EL GANCHO (HOOK) DE VENTAS   -->
+    <!-- ======================================= -->
+    <section class="max-w-4xl mx-auto py-16 text-center">
+      <img
+        src="/torcidax_avatars.png"
+        alt="Transformación de un avatar de TorcidaX"
+        class="h-64 mx-auto"
+      />
+      <h1 class="text-4xl sm:text-6xl font-black mt-12 leading-tight uppercase">
+        DALE A TU AVATAR LA <span class="text-neon-green">CARA DE TU PASIÓN.</span>
+      </h1>
+      <p class="text-lg text-gray-400 max-w-xl mx-auto mt-6">
+        Compra Puntos o suscríbete al Pase de Temporada y personaliza tu avatar al instante. Sin esperar.
+      </p>
+      <div class="mt-10">
+        <a
+          href="#comprar"
+          class="inline-block bg-neon-green text-gray-900 font-bold text-xl px-10 py-4 rounded-lg shadow-neon-green transition-transform transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-neon-green focus:ring-opacity-50"
+        >
+          ¡POTENCIA TU AVATAR AHORA!
+        </a>
+      </div>
+    </section>
+
+    <!-- ======================================= -->
+    <!-- SECCIÓN 2: PROBLEMA / SOLUCIÓN          -->
+    <!-- ======================================= -->
+    <section class="bg-brand-dark-blue py-16 rounded-2xl">
+        <div class="max-w-3xl mx-auto text-center px-4">
+            <h2 class="text-3xl sm:text-4xl font-bold">
+                Las misiones son divertidas. <br/> <span class="text-neon-green">Esperar no lo es.</span>
+            </h2>
+            <p class="text-lg text-gray-400 mt-6">
+                Completar misiones y ganar puntos es increíble, pero conseguir esa camiseta oficial o el accesorio exclusivo puede llevar semanas. ¿Por qué esperar para demostrar quién manda?
+            </p>
+        </div>
+    </section>
+
+    <!-- ======================================= -->
+    <!-- SECCIÓN 3: LA OFERTA (PACKS)           -->
+    <!-- ======================================= -->
+    <section id="comprar" class="max-w-7xl mx-auto py-24">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold tracking-tight">ELIGE TU ATAJO A LA GLORIA</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Card Principal: Pase de Temporada -->
+        <div class="bg-brand-dark-blue border-2 border-neon-green rounded-2xl p-8 flex flex-col shadow-2xl shadow-neon-green/20">
+          <div class="flex justify-between items-start gap-4">
+            <h3 class="text-2xl font-bold text-neon-green">PASE DE TEMPORADA</h3>
+            <span class="flex-shrink-0 bg-neon-green/20 text-neon-green text-xs font-bold px-3 py-1 rounded-full">MEJOR VALOR</span>
+          </div>
+          <p class="text-gray-400 mt-2">La suscripción definitiva para el verdadero hincha. Recibe 7.500 puntos cada mes y beneficios exclusivos.</p>
+          <ul class="text-left space-y-3 my-8 text-gray-300 flex-grow">
+            <li class="flex items-center"><svg class="h-5 w-5 text-neon-green mr-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg><b>7.500 Puntos</b> cada mes (90.000 por año)</li>
+            <li class="flex items-center"><svg class="h-5 w-5 text-neon-green mr-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>Ítems cosméticos <b>EXCLUSIVOS</b> para suscriptores</li>
+            <li class="flex items-center"><svg class="h-5 w-5 text-neon-green mr-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg><b>Aura Verde Neón</b> de estatus en tu avatar</li>
+            <li class="flex items-center"><svg class="h-5 w-5 text-neon-green mr-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>Acceso anticipado a nuevos ítems de la tienda</li>
+          </ul>
+          <button class="w-full bg-neon-green text-gray-900 font-bold text-lg py-4 rounded-lg shadow-neon-green transition-transform transform hover:scale-105">
+            SUSCRIBIRSE POR $49.99 USD/AÑO
+          </button>
+        </div>
+
+        <!-- Grid para los Packs de Puntos -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+          <!-- Pack Bronce -->
+          <div class="bg-brand-dark-blue border border-gray-700 rounded-2xl p-6 flex flex-col">
+            <h4 class="font-bold text-xl text-white">Pack Bronce</h4>
+            <p class="text-3xl font-black text-white mt-2">5.000 <span class="text-lg font-bold text-gray-400">Puntos</span></p>
+            <div class="flex-grow"></div>
+            <button class="mt-6 w-full bg-gray-700 text-white font-bold py-3 rounded-lg hover:bg-gray-600">COMPRAR POR $5.00</button>
+          </div>
+          <!-- Pack Plata -->
+          <div class="bg-brand-dark-blue border-2 border-neon-green rounded-2xl p-6 flex flex-col relative overflow-hidden">
+             <div class="absolute -top-1 -right-1 bg-neon-green text-gray-900 text-xs font-bold px-3 py-1 rounded-bl-lg">MÁS POPULAR</div>
+            <h4 class="font-bold text-xl text-white">Pack Plata</h4>
+            <p class="text-3xl font-black text-white mt-2">12.000 <span class="text-lg font-bold text-gray-400">Puntos</span></p>
+            <p class="text-neon-green font-semibold">¡+20% Bonus!</p>
+            <div class="flex-grow"></div>
+            <button class="mt-4 w-full bg-neon-green text-gray-900 font-bold py-3 rounded-lg shadow-neon-green/50 transform hover:scale-105">COMPRAR POR $10.00</button>
+          </div>
+          <!-- Pack Oro -->
+          <div class="bg-brand-dark-blue border border-gray-700 rounded-2xl p-6 flex flex-col">
+            <h4 class="font-bold text-xl text-white">Pack Oro</h4>
+            <p class="text-3xl font-black text-white mt-2">35.000 <span class="text-lg font-bold text-gray-400">Puntos</span></p>
+            <p class="text-gray-400 font-semibold">¡+40% Bonus!</p>
+            <div class="flex-grow"></div>
+            <button class="mt-4 w-full bg-gray-700 text-white font-bold py-3 rounded-lg hover:bg-gray-600">COMPRAR POR $25.00</button>
+          </div>
+          <!-- Pack Diamante -->
+          <div class="bg-brand-dark-blue border border-gray-700 rounded-2xl p-6 flex flex-col">
+            <h4 class="font-bold text-xl text-white">Pack Diamante</h4>
+            <p class="text-3xl font-black text-white mt-2">75.000 <span class="text-lg font-bold text-gray-400">Puntos</span></p>
+            <p class="text-gray-400 font-semibold">¡+50% Bonus!</p>
+            <div class="flex-grow"></div>
+            <button class="mt-4 w-full bg-gray-700 text-white font-bold py-3 rounded-lg hover:bg-gray-600">COMPRAR POR $50.00</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================= -->
+    <!-- SECCIÓN 4: PRUEBA SOCIAL Y URGENCIA     -->
+    <!-- ======================================= -->
+    <section class="max-w-7xl mx-auto pb-24">
+        <div class="bg-brand-dark-blue border border-gray-700 rounded-2xl p-8">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-8">
+                <div class="flex items-center gap-4">
+                    <div class="bg-neon-green/20 text-neon-green p-3 rounded-lg"><svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm-3 3a2 2 0 11-4 0 2 2 0 014 0zM21 10a2 2 0 11-4 0 2 2 0 014 0z" /></svg></div>
+                    <div>
+                        <p class="font-bold">Únete a Miles</p>
+                        <p class="text-sm text-gray-400">Más de 10.000 hinchas ya están personalizando.</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="bg-neon-green/20 text-neon-green p-3 rounded-lg"><svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg></div>
+                    <div>
+                        <p class="font-bold">Oferta de Lanzamiento</p>
+                        <p class="text-sm text-gray-400">¡Compra ahora y gana un ítem bonus exclusivo!</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="bg-neon-green/20 text-neon-green p-3 rounded-lg"><svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" /></svg></div>
+                    <div>
+                        <p class="font-bold">Compra Segura</p>
+                        <p class="text-sm text-gray-400">Pago seguro vía Pagopar. Puntos entregados al instante.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  </main>
+</Layout>

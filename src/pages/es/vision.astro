@@ -1,0 +1,174 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+// Array traducido al español
+const flywheelSteps = [
+    { num: '1', title: 'Atracción de Hinchas', text: 'Los hinchas se unen gratis, creando su identidad digital (Avatar NFT) y participando en misiones que recompensan su pasión con Puntos.' },
+    { num: '2', title: 'Engagement Masivo', text: 'La gamificación, las "Barras Digitales" y la competencia constante crean una comunidad hiperactiva con métricas de retención sin precedentes.' },
+    { num: '3', title: 'Demanda de Marcas', text: 'Marcas y clubes, a través de nuestro SDK, pagan para acceder a esta atención, lanzando campañas que los hinchas realmente quieren completar.' },
+    { num: '4', title: 'Inyección de Valor', text: 'Las marcas compran el token $TORX con dinero real para financiar las recompensas de las misiones, creando una demanda constante y sostenible para el token.' },
+    { num: '5', title: 'Economía Circular', text: 'Los hinchas usan los $TORX ganados para adquirir NFTs en el marketplace, personalizar sus avatares y participar en la economía P2P.' },
+    { num: '6', title: 'Gobernanza DAO', text: 'El 80% de los ingresos generados por un fandom se asigna a un "Tesoro del Hincha" (Fan Treasury), controlado por los fans más activos vía DAO para financiar más recompensas y proyectos.' },
+];
+---
+<Layout title="Visión TorcidaX | El Futuro del Fan Engagement">
+<main class="w-full text-white">
+
+    <!-- HERO SECTION -->
+    <section class="bg-gray-900 text-center py-24 sm:py-32 px-4">
+      <div class="max-w-4xl mx-auto">
+        <span class="inline-block bg-vision-blue/10 text-vision-blue font-semibold px-4 py-2 rounded-full text-sm">La Próxima Generación del Fan Engagement</span>
+        <h1 class="text-4xl sm:text-6xl font-black mt-6 leading-tight">
+          Construyendo la Infraestructura de la Pasión
+        </h1>
+        <p class="text-lg text-gray-400 max-w-3xl mx-auto mt-6">
+          TorcidaX no es solo una aplicación. Es una nación digital soberana para hinchas, impulsada por una app-chain propia y una economía donde la pasión tiene valor real y la gobernanza es descentralizada.
+        </p>
+        <div class="mt-10">
+          <a href="#preventa" class="inline-block bg-vision-blue text-white font-bold text-lg px-8 py-4 rounded-lg transition-transform transform hover:scale-105">
+            Participar en la Preventa $TORX
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE STRATEGIC SHIFT -->
+    <section class="py-20 sm:py-28 px-4">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold">De App Viral a Ecosistema Soberano</h2>
+            <p class="text-lg text-gray-400 mt-4 max-w-3xl mx-auto">Nuestra estrategia es radicalmente diferente. Empezamos con la simplicidad de una app Web2 para alcanzar a millones, y evolucionamos hacia la profundidad de un ecosistema Web3 para empoderarlos.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
+                <div class="bg-brand-dark-blue p-8 rounded-2xl border border-gray-700">
+                    <h3 class="text-2xl font-bold text-neon-green">Fase 1: "Blockchain Sigiloso" (0-1M Fans)</h3>
+                    <p class="text-gray-300 mt-3">Experiencia Web2 sin fricción. Los usuarios ganan "Puntos" y coleccionan "Ítems Digitales". Tras bambalinas, cada acción es una transacción en nuestra app-chain, construyendo un historial de propiedad verificable desde el primer día, sin que el usuario perciba la complejidad.</p>
+                </div>
+                <div class="bg-brand-dark-blue p-8 rounded-2xl border border-gray-700">
+                    <h3 class="text-2xl font-bold text-vision-blue">Fase 2: "La Gran Revelación" (Post-Tracción)</h3>
+                    <p class="text-gray-300 mt-3">Con la masa crítica alcanzada, revelamos la infraestructura subyacente. Los "Puntos" se convierten 1:1 en el token $TORX. Los "Ítems" se vuelven NFTs transferibles. La comunidad descubre que siempre fue dueña de sus activos, y ahora tiene las herramientas para gobernarlos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CORE TECHNOLOGY -->
+    <section class="bg-brand-dark-blue py-20 sm:py-28 px-4 rounded-t-3xl">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl sm:text-4xl font-bold">Tecnología Soberana para un Ecosistema Soberano</h2>
+                <p class="text-lg text-gray-400 mt-4">No construimos sobre arena movediza. Construimos nuestra propia base para garantizar escalabilidad, UX perfecta y control total.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-900 p-6 rounded-xl border border-gray-700">
+                    <h4 class="font-bold text-xl text-vision-blue">App-Chain Propia</h4>
+                    <p class="text-sm text-gray-400 mt-2">Construida con <b class="text-white">Cosmos SDK</b>, nos da control total sobre la economía. Las tarifas de transacción para usuarios son cero, subsidiadas por el ecosistema. La escalabilidad es horizontal y predecible.</p>
+                </div>
+                <div class="bg-gray-900 p-6 rounded-xl border border-gray-700">
+                    <h4 class="font-bold text-xl text-vision-blue">Smart Contracts Seguros</h4>
+                    <p class="text-sm text-gray-400 mt-2">Usamos <b class="text-white">CosmWasm</b> para contratos inteligentes en Rust, garantizando seguridad y performance para la gestión de NFTs, DAOs y la lógica compleja de nuestro modelo de negocio.</p>
+                </div>
+                <div class="bg-gray-900 p-6 rounded-xl border border-gray-700">
+                    <h4 class="font-bold text-xl text-vision-blue">Account Abstraction</h4>
+                    <p class="text-sm text-gray-400 mt-2">La experiencia del usuario es de una app nativa. Las billeteras se crean y gestionan tras bambalinas. El usuario nunca ve una "frase semilla". La complejidad de la blockchain es 100% abstraída.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- THE FLYWHEEL SECTION -->
+    <section class="py-20 sm:py-28 px-4">
+        <div class="max-w-4xl mx-auto text-center mb-16">
+            <h2 class="text-3xl sm:text-4xl font-bold">El Círculo Virtuoso de la Economía de la Pasión</h2>
+            <p class="text-lg text-gray-400 mt-4">Nuestro modelo de negocio no es lineal; es un flywheel auto-reforzado donde cada participante alimenta el crecimiento del siguiente.</p>
+        </div>
+        <div class="max-w-2xl mx-auto space-y-8">
+            {flywheelSteps.map(step => (
+                <div class="flex items-start space-x-6">
+                    <div class="flex-shrink-0 bg-vision-blue text-white w-12 h-12 rounded-full flex items-center justify-center font-black text-2xl">{step.num}</div>
+                    <div>
+                        <h4 class="font-bold text-xl">{step.title}</h4>
+                        <p class="text-gray-400 mt-1">{step.text}</p>
+                    </div>
+                </div>
+            ))}
+        </div>
+    </section>
+    
+    <!-- FAN OWNERSHIP & DAO -->
+    <section class="bg-brand-dark-blue py-20 sm:py-28 px-4">
+        <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-3xl sm:text-4xl font-bold">La Revolución de la Propiedad del Hincha</h2>
+                <p class="text-lg text-gray-300 mt-4">Este es nuestro mayor diferencial. En TorcidaX, los hinchas no son el producto; son los propietarios. El 80% de todos los ingresos generados por un fandom se devuelve a la comunidad a través de un <b class="text-white">Tesoro del Hincha (Fan Treasury)</b>.</p>
+                <p class="text-gray-400 mt-3">Controlado por una <b class="text-white">DAO (Organización Autónoma Descentralizada)</b>, los hinchas más activos votan en propuestas para decidir cómo usar esos fondos: desde sorteos de camisetas firmadas y viajes, hasta la financiación de proyectos sociales y murales para la hinchada.</p>
+            </div>
+            <div class="bg-gray-900 border border-gray-700 rounded-2xl p-8">
+                <h4 class="font-bold text-xl text-center text-vision-blue">Ejemplo: Propuesta de la DAO de Boca Jrs.</h4>
+                <div class="mt-4 space-y-4">
+                    <div class="bg-gray-800 p-4 rounded-lg">
+                        <p class="font-semibold">Sorteo de 10 camisetas firmadas</p>
+                        <p class="text-sm text-gray-400">Costo: $5,000 del Tesoro</p>
+                        <div class="w-full bg-gray-700 rounded-full h-2.5 mt-2">
+                            <div class="bg-green-500 h-2.5 rounded-full" style="width: 82%"></div>
+                        </div>
+                        <p class="text-xs text-right mt-1 text-green-400">82% Aprobado ✅</p>
+                    </div>
+                    <div class="bg-gray-800 p-4 rounded-lg">
+                        <p class="font-semibold">Financiar mural en el barrio de La Boca</p>
+                        <p class="text-sm text-gray-400">Costo: $12,000 del Tesoro</p>
+                        <div class="w-full bg-gray-700 rounded-full h-2.5 mt-2">
+                            <div class="bg-green-500 h-2.5 rounded-full" style="width: 71%"></div>
+                        </div>
+                         <p class="text-xs text-right mt-1 text-green-400">71% Aprobado ✅</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ROADMAP -->
+    <section class="py-20 sm:py-28 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl sm:text-4xl font-bold">Roadmap Acelerado</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-brand-dark-blue p-6 rounded-xl border border-gray-700">
+                    <p class="text-sm font-bold text-vision-blue">Fase 0 (Ahora - 2025)</p>
+                    <h4 class="font-semibold text-lg mt-1">Lanzamiento y Tracción</h4>
+                    <p class="text-xs text-gray-400 mt-2">Lanzamiento de la PWA, adquisición de los primeros 100k hinchas y validación del engagement con misiones orgánicas.</p>
+                </div>
+                <div class="bg-brand-dark-blue p-6 rounded-xl border border-gray-700">
+                    <p class="text-sm font-bold text-vision-blue">Fase 1 (Enero 2026)</p>
+                    <h4 class="font-semibold text-lg mt-1">SDK y Monetización</h4>
+                    <p class="text-xs text-gray-400 mt-2">Lanzamiento del SDK para marcas. Onboarding de los primeros socios B2B y acercamiento estratégico a los clubes.</p>
+                </div>
+                <div class="bg-brand-dark-blue p-6 rounded-xl border border-gray-700">
+                    <p class="text-sm font-bold text-vision-blue">Fase 2 (Marzo 2026)</p>
+                    <h4 class="font-semibold text-lg mt-1">La Gran Revelación (Web3)</h4>
+                    <p class="text-xs text-gray-400 mt-2">Lanzamiento del token $TORX, migración de billeteras, activación del marketplace P2P y de la gobernanza vía DAO.</p>
+                </div>
+                <div class="bg-brand-dark-blue p-6 rounded-xl border border-gray-700">
+                    <p class="text-sm font-bold text-vision-blue">Fase 3 (Q3-Q4 2026)</p>
+                    <h4 class="font-semibold text-lg mt-1">Expansión Global</h4>
+                    <p class="text-xs text-gray-400 mt-2">Evolución a avatares 3D, experiencias AR/VR y expansión a nuevos mercados como la NFL, NBA y ligas europeas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- CTA DE PREVENTA -->
+    <section id="preventa" class="bg-vision-blue text-center py-20 sm:py-24 px-4">
+      <div class="max-w-3xl mx-auto">
+        <h2 class="text-3xl sm:text-4xl font-black">El Momento es Ahora: Participa en la Preventa de $TORX</h2>
+        <p class="text-lg text-blue-200 mt-4">Ofrecemos una oportunidad única para que los primeros visionarios adquieran el token $TORX antes del lanzamiento público. Al participar, no solo estás invirtiendo, te estás convirtiendo en parte de la fundación de la primera economía de hinchas verdaderamente descentralizada.</p>
+        <div class="mt-8">
+          <a href="https://arapy.dev" target="_blank" rel="noopener noreferrer" class="inline-block bg-white text-vision-blue font-bold text-lg px-8 py-4 rounded-lg transition-transform transform hover:scale-105">
+            PARTICIPAR EN LA PREVENTA
+          </a>
+        </div>
+        <p class="text-xs text-blue-300 mt-4">Para tu seguridad, la compra será procesada a través de nuestra plataforma de pagos en Arapy.dev.</p>
+      </div>
+    </section>
+
+</main>
+</Layout>

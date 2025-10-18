@@ -1,0 +1,63 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+<Layout title="Contact Us | TorcidaX">
+  <main class="w-full px-4">
+    <section class="max-w-3xl mx-auto py-16 sm:py-24">
+      <div class="text-center">
+        <h1 class="text-4xl sm:text-5xl font-black">Get in Touch</h1>
+        <p class="text-lg text-gray-400 mt-4 max-w-2xl mx-auto">
+          Have a question, a partnership proposal, or just want to talk about the future of fan engagement? We'd love to hear from you.
+        </p>
+      </div>
+
+      <div class="mt-16 grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+        <!-- Contact Info -->
+        <div class="space-y-6">
+          <div>
+            <h2 class="text-xl font-bold text-vision-blue">General Inquiries</h2>
+            <p class="text-gray-300 mt-1">For general questions about the platform.</p>
+            <a href="mailto:hello@torcidax.com" class="text-neon-green font-semibold hover:underline">hello@torcidax.com</a>
+          </div>
+          <div>
+            <h2 class="text-xl font-bold text-vision-blue">Partnerships & Brands</h2>
+            <p class="text-gray-300 mt-1">Interested in launching a campaign?</p>
+            <a href="mailto:partners@torcidax.com" class="text-neon-green font-semibold hover:underline">partners@torcidax.com</a>
+          </div>
+          <div>
+            <h2 class="text-xl font-bold text-vision-blue">Investors</h2>
+            <p class="text-gray-300 mt-1">For information about the $TORX presale and investment opportunities.</p>
+            <a href="mailto:invest@torcidax.com" class="text-neon-green font-semibold hover:underline">invest@torcidax.com</a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form action="#" method="POST" class="space-y-6">
+          <div>
+            <label for="name" class="block text-sm font-medium text-gray-300">Full Name</label>
+            <div class="mt-1">
+              <input type="text" name="name" id="name" required class="block w-full rounded-md border-gray-700 bg-gray-800 shadow-sm focus:border-vision-blue focus:ring-vision-blue sm:text-sm p-3">
+            </div>
+          </div>
+          <div>
+            <label for="email" class="block text-sm font-medium text-gray-300">Email</label>
+            <div class="mt-1">
+              <input id="email" name="email" type="email" autocomplete="email" required class="block w-full rounded-md border-gray-700 bg-gray-800 shadow-sm focus:border-vision-blue focus:ring-vision-blue sm:text-sm p-3">
+            </div>
+          </div>
+          <div>
+            <label for="message" class="block text-sm font-medium text-gray-300">Message</label>
+            <div class="mt-1">
+              <textarea id="message" name="message" rows="4" required class="block w-full rounded-md border-gray-700 bg-gray-800 shadow-sm focus:border-vision-blue focus:ring-vision-blue sm:text-sm p-3"></textarea>
+            </div>
+          </div>
+          <div>
+            <button type="submit" class="w-full justify-center rounded-md border border-transparent bg-vision-blue py-3 px-4 text-base font-bold text-white shadow-sm hover:bg-opacity-80 focus:outline-none focus:ring-2 focus:ring-vision-blue focus:ring-offset-2 focus:ring-offset-gray-900">
+              Send Message
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+</Layout>

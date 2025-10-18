@@ -1,0 +1,55 @@
+export const languages = {
+  pt: '🇧🇷 PT',
+  es: '🇦🇷 ES',
+  en: '🇺🇸 EN',
+};
+
+export const defaultLang = 'pt';
+
+export const ui = {
+  pt: {
+    'nav.fans': 'Fãs',
+    'nav.shop': 'Comprar',
+    'nav.brands': 'Marcas',
+    'nav.clubs': 'Clubes',
+    'nav.vision': 'Visão',
+    'nav.cta': 'Criar Avatar',
+    'footer.description': 'A plataforma onde sua paixão vira identidade digital. Junte-se à nação de fãs.',
+    'footer.navigation': 'Navegação',
+    'footer.legal': 'Legal',
+    'footer.terms': 'Termos de Serviço',
+    'footer.privacy': 'Política de Privacidade',
+    'footer.copyright': 'Todos os direitos reservados.',
+    'footer.developedBy': 'Desenvolvido por',
+  },
+  es: {
+    'nav.fans': 'Hinchas',
+    'nav.shop': 'Comprar',
+    'nav.brands': 'Marcas',
+    'nav.clubs': 'Clubes',
+    'nav.vision': 'Visión',
+    'nav.cta': 'Crear Avatar',
+    'footer.description': 'La plataforma donde tu pasión se convierte en identidad digital. Únete a la nación de hinchas.',
+    'footer.navigation': 'Navegación',
+    'footer.legal': 'Legal',
+    'footer.terms': 'Términos de Servicio',
+    'footer.privacy': 'Política de Privacidad',
+    'footer.copyright': 'Todos los derechos reservados.',
+    'footer.developedBy': 'Desarrollado por',
+  },
+  en: {
+    'nav.fans': 'Fans',
+    'nav.shop': 'Shop',
+    'nav.brands': 'Brands',
+    'nav.clubs': 'Clubs',
+    'nav.vision': 'Vision',
+    'nav.cta': 'Create Avatar',
+    'footer.description': 'The platform where your passion becomes your digital identity. Join the nation of fans.',
+    'footer.navigation': 'Navigation',
+    'footer.legal': 'Legal',
+    'footer.terms': 'Terms of Service',
+    'footer.privacy': 'Privacy Policy',
+    'footer.copyright': 'All rights reserved.',
+    'footer.developedBy': 'Developed by',
+  },
+} as const;

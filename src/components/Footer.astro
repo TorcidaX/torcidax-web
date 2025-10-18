@@ -1,0 +1,52 @@
+---
+import { ui } from '../i18n/ui';
+
+function getLangFromUrl(url: URL) {
+  const [, lang] = url.pathname.split('/');
+  if (lang in ui) return lang as keyof typeof ui;
+  return 'pt';
+}
+
+const lang = getLangFromUrl(Astro.url);
+const t = ui[lang];
+---
+<footer class="bg-brand-dark-blue border-t border-gray-800">
+    <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Logo e info -->
+            <div class="space-y-4">
+                <a href={`/${lang}/`} class="text-3xl font-black text-white">Torcida<span class="text-neon-green">X</span></a>
+                <p class="text-gray-400 text-sm max-w-xs">{t['footer.description']}</p>
+            </div>
+
+            <!-- Links de Navegação -->
+            <div>
+                <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">{t['footer.navigation']}</h3>
+                <ul class="mt-4 space-y-2">
+                    <li><a href={`/${lang}/`} class="text-base text-gray-300 hover:text-white">{t['nav.fans']}</a></li>
+                    <li><a href={`/${lang}/brands`} class="text-base text-gray-300 hover:text-white">{t['nav.brands']}</a></li>
+                    <li><a href={`/${lang}/clubs`} class="text-base text-gray-300 hover:text-white">{t['nav.clubs']}</a></li>
+                    <li><a href={`/${lang}/vision`} class="text-base text-gray-300 hover:text-white">{t['nav.vision']}</a></li>
+                </ul>
+            </div>
+
+            <!-- Links Legais e Contato (CON ENLACES FIJOS A /en/) -->
+            <div>
+                <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">{t['footer.legal']} & Contact</h3>
+                <ul class="mt-4 space-y-2">
+                    <li><a href="/en/terms" class="text-base text-gray-300 hover:text-white">Terms of Service</a></li>
+                    <li><a href="/en/privacy" class="text-base text-gray-300 hover:text-white">Privacy Policy</a></li>
+                    <li><a href="/en/contact" class="text-base text-gray-300 hover:text-white">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Barra Inferior -->
+        <div class="mt-12 border-t border-gray-800 pt-8 text-center text-sm text-gray-500">
+            <p>&copy; {new Date().getFullYear()} TorcidaX. {t['footer.copyright']}</p>
+            <p class="mt-1">
+                {t['footer.developedBy']} <a href="https://arapy.dev" target="_blank" rel="noopener noreferrer" class="font-semibold text-gray-400 hover:text-vision-blue">Arapy Tech (Arapy.dev)</a>
+            </p>
+        </div>
+    </div>
+</footer>
